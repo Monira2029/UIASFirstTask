@@ -42,3 +42,58 @@ footer {
 .footer-column ul li a:hover {
       color: #fff;
 }
+.carousel-item img {
+  width: 100%;
+  height: auto;
+  max-height: 500px; 
+  object-fit: cover; 
+}
+section.study-abroad {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+section.study-abroad h2 {
+    color: #003366;
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+.card {
+    background: hsl(98, 65%, 72%);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    padding: 20px;
+}
+.card:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    color: hsl(98, 65%, 72%);
+    background-color: white;
+}
+.card h3 {
+    margin-top: 15px;
+    color: #002147;
+}
+.card p {
+    color: #555;
+    font-size: 15px;
+    line-height: 1.6;
+}
